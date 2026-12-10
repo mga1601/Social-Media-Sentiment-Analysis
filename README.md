@@ -4,7 +4,7 @@ A comprehensive sentiment analysis project that analyzes social media posts to d
 
 ## 🎯 Project Overview
 
-This project performs sentiment analysis on social media data using multiple approaches:
+This project performs sentiment analysis on social media data using multiple approaches
 - **Rule-based methods**: TextBlob and VADER
 - **Machine learning models**: Logistic Regression, Naive Bayes, and SVM
 - **Comprehensive analysis**: Text preprocessing, feature extraction, and model comparison
