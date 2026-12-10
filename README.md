@@ -2,6 +2,8 @@
 
 A comprehensive sentiment analysis project that analyzes social media posts to determine emotional tone and public opinion. This project demonstrates various NLP techniques, machine learning models, and data visualization methods.
 
+**Live:** https://social-media-sentiment-analysis-mga16.onrender.com/
+
 ## 🎯 Project Overview
 
 This project performs sentiment analysis on social media data using multiple approaches
