@@ -11,7 +11,7 @@ This project performs sentiment analysis on social media data using multiple app
 
 ## 📊 Key Features
 
-- **Multi-method Analysis**: Compare different sentiment analysis approaches
+- **Multi-method Analysis**: Compare different sentiment analysis approaches:
 - **Data Preprocessing**: Clean and prepare social media text data
 - **Machine Learning Pipeline**: Train and evaluate multiple ML models
 - **Interactive Visualizations**: Generate insights through various charts and plots
@@ -193,10 +193,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Gautham Venkatesh**
-- GitHub: [@gauthamvenkatesh](https://github.com/gauthamvenkatesh)
+**A M**
+- GitHub: [@gauthamvenkat](https://github.com/gauthamvenkatesh)
 - LinkedIn: [Gautham Venkatesh](https://www.linkedin.com/in/gauthamvenkatesh)
-- Email: connect@gauthamvenkatesh.com
+- Email: ....
 
 ## 🙏 Acknowledgments
 
